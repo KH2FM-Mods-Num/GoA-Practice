@@ -1,0 +1,8 @@
+Program 0x00
+Party DEFAULT
+MapVisibility 0x0000000b 0x00000000
+Spawn "m_00"
+Spawn "m_10"
+Spawn "m_11"
+Spawn "m_70"
+Spawn "e_50"

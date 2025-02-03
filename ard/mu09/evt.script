@@ -1,0 +1,25 @@
+Program 0x01
+Party W_FRIEND
+BattleLevel 10
+AreaSettings 9 -1
+	SetUnk05 0x1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 1 -1
+	SetUnk05 0x1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "e_10"
+Spawn "e_50"
+Spawn "d00_"
+
+
+Program 0x4B
+Bgm 145 145
+BattleLevel 10
+AreaSettings 16 -1
+	SetUnk05 0x1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0

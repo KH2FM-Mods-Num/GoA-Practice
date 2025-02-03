@@ -1,0 +1,10 @@
+Program 0x4B
+Party W_FRIEND
+Bgm 111 111
+BattleLevel 36
+AreaSettings 7 -1
+	SetUnk05 0x1
+	SetJump Type 1 World HB Area 26 Entrance 27 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "e_06"

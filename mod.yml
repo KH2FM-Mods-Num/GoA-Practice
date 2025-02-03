@@ -1,0 +1,520 @@
+title: GoA Practice v1.54.2
+description: Practice Mod
+assets:
+#Various Stuff
+- name: 00battle.bin
+  method: binarc
+  source:
+  - name: lvup #Unreachable EXP
+    type: list
+    method: listpatch
+    source:
+    - name: 00battle.bin/LvupList.yml
+      type: lvup
+  - name: enmp #Halve MCP's HP & Remove Terra and Datas' Fixed Levels
+    type: list
+    method: listpatch
+    source:
+    - name: 00battle.bin/EnmpList.yml
+      type: enmp
+  - name: plrp #Unequip Auto Limit, Equip Mulan, Tron, & Lion Sora
+    type: list
+    method: listpatch
+    source:
+    - name: 00battle.bin/PlrpList.yml
+      type: plrp
+  - name: fmlv #Unreachable EXP
+    type: list
+    method: listpatch
+    source:
+    - name: 00battle.bin/FmlvList.yml
+      type: fmlv
+#Progress Flags
+- name: 00progress.bin
+  method: binarc
+  source:
+  - name: hb
+    type: list
+    method: copy
+    source:
+    - name: 00progress.bin/hb.bin
+#Various Stuff
+- name: 03system.bin
+  method: binarc
+  source:
+  - name: went #Implement New Weapon Models
+    type: list
+    method: copy
+    source:
+      - name: 03system.bin/went.bin
+  - name: item #Implement New Pictures & Stats
+    type: list
+    method: listpatch
+    source:
+    - name: 03system.bin/ItemList.yml
+      type: item
+#GoA Data Portal New Flag Requirements
+- name: obj/F_HB130.mdlx
+  method: binarc
+  source:
+  - name: f_hb
+    type: bdx
+    method: bdscript
+    source:
+    - name: obj/F_HB130.bdscript
+#ARD Editing
+- name: ard/bb00.ard #Entrance Hall
+  multi:
+  - name: ard/jp/bb00.ard
+  - name: ard/us/bb00.ard
+  - name: ard/fr/bb00.ard
+  - name: ard/gr/bb00.ard
+  - name: ard/it/bb00.ard
+  - name: ard/sp/bb00.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/bb00/evt.script
+- name: ard/bb01.ard #Parlor
+  multi:
+  - name: ard/jp/bb01.ard
+  - name: ard/us/bb01.ard
+  - name: ard/fr/bb01.ard
+  - name: ard/gr/bb01.ard
+  - name: ard/it/bb01.ard
+  - name: ard/sp/bb01.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/bb01/evt.script
+- name: ard/bb03.ard #Beast's Room
+  multi:
+  - name: ard/jp/bb03.ard
+  - name: ard/us/bb03.ard
+  - name: ard/fr/bb03.ard
+  - name: ard/gr/bb03.ard
+  - name: ard/it/bb03.ard
+  - name: ard/sp/bb03.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/bb03/evt.script
+- name: ard/bb04.ard #Ballroom (Light)
+  multi:
+  - name: ard/jp/bb04.ard
+  - name: ard/us/bb04.ard
+  - name: ard/fr/bb04.ard
+  - name: ard/gr/bb04.ard
+  - name: ard/it/bb04.ard
+  - name: ard/sp/bb04.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/bb04/evt.script
+- name: ard/bb05.ard #Ballroom (Dark)
+  multi:
+  - name: ard/jp/bb05.ard
+  - name: ard/us/bb05.ard
+  - name: ard/fr/bb05.ard
+  - name: ard/gr/bb05.ard
+  - name: ard/it/bb05.ard
+  - name: ard/sp/bb05.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/bb05/evt.script
+- name: ard/bb11.ard #Undercroft
+  multi:
+  - name: ard/jp/bb11.ard
+  - name: ard/us/bb11.ard
+  - name: ard/fr/bb11.ard
+  - name: ard/gr/bb11.ard
+  - name: ard/it/bb11.ard
+  - name: ard/sp/bb11.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/bb11/evt.script
+- name: ard/bb12.ard #Secret Passage
+  multi:
+  - name: ard/jp/bb12.ard
+  - name: ard/us/bb12.ard
+  - name: ard/fr/bb12.ard
+  - name: ard/gr/bb12.ard
+  - name: ard/it/bb12.ard
+  - name: ard/sp/bb12.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/bb12/evt.script
+- name: ard/bb15.ard #Bridge (Xaldin)
+  multi:
+  - name: ard/jp/bb15.ard
+  - name: ard/us/bb15.ard
+  - name: ard/fr/bb15.ard
+  - name: ard/gr/bb15.ard
+  - name: ard/it/bb15.ard
+  - name: ard/sp/bb15.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/bb15/evt.script
+- name: ard/hb26.ard #Garden of Assemblage (Various Stuff)
+  multi:
+  - name: ard/jp/hb26.ard
+  - name: ard/us/hb26.ard
+  - name: ard/fr/hb26.ard
+  - name: ard/gr/hb26.ard
+  - name: ard/it/hb26.ard
+  - name: ard/sp/hb26.ard
+  method: binarc
+  source:
+  - name: map
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb26/map.script
+  - name: m_70 #Save Point, Moogle Shop
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/m_70.yml
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb26/evt.script
+  - name: e_00
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_00.yml
+  - name: e_01
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_01.yml
+  - name: e_02
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_02.yml
+  - name: e_03
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_03.yml
+  - name: e_04
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_04.yml
+  - name: e_05
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_05.yml
+  - name: e_06
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_06.yml
+  - name: e_07
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_07.yml
+  - name: e_08
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_08.yml
+  - name: e_09
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_09.yml
+  - name: e_10
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_10.yml
+  - name: e_11
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_11.yml
+  - name: e_12
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_12.yml
+  - name: e_13
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_13.yml
+- name: ard/hb32.ard #The Old Mansion (Vexen)
+  multi:
+  - name: ard/jp/hb32.ard
+  - name: ard/us/hb32.ard
+  - name: ard/fr/hb32.ard
+  - name: ard/gr/hb32.ard
+  - name: ard/it/hb32.ard
+  - name: ard/sp/hb32.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb32/evt.script
+- name: ard/mu01.ard #Encampment
+  multi:
+  - name: ard/jp/mu01.ard
+  - name: ard/us/mu01.ard
+  - name: ard/fr/mu01.ard
+  - name: ard/gr/mu01.ard
+  - name: ard/it/mu01.ard
+  - name: ard/sp/mu01.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/mu01/evt.script
+- name: ard/mu02.ard #Checkpoint
+  multi:
+  - name: ard/jp/mu02.ard
+  - name: ard/us/mu02.ard
+  - name: ard/fr/mu02.ard
+  - name: ard/gr/mu02.ard
+  - name: ard/it/mu02.ard
+  - name: ard/sp/mu02.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/mu02/evt.script
+- name: ard/mu03.ard #Mountain Trail
+  multi:
+  - name: ard/jp/mu03.ard
+  - name: ard/us/mu03.ard
+  - name: ard/fr/mu03.ard
+  - name: ard/gr/mu03.ard
+  - name: ard/it/mu03.ard
+  - name: ard/sp/mu03.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/mu03/evt.script
+- name: ard/mu05.ard #Village Cave
+  multi:
+  - name: ard/jp/mu05.ard
+  - name: ard/us/mu05.ard
+  - name: ard/fr/mu05.ard
+  - name: ard/gr/mu05.ard
+  - name: ard/it/mu05.ard
+  - name: ard/sp/mu05.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/mu05/evt.script
+- name: ard/mu07.ard #Summit
+  multi:
+  - name: ard/jp/mu07.ard
+  - name: ard/us/mu07.ard
+  - name: ard/fr/mu07.ard
+  - name: ard/gr/mu07.ard
+  - name: ard/it/mu07.ard
+  - name: ard/sp/mu07.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/mu07/evt.script
+- name: ard/mu08.ard #Imperial Square
+  multi:
+  - name: ard/jp/mu08.ard
+  - name: ard/us/mu08.ard
+  - name: ard/fr/mu08.ard
+  - name: ard/gr/mu08.ard
+  - name: ard/it/mu08.ard
+  - name: ard/sp/mu08.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/mu08/evt.script
+- name: ard/mu09.ard #Palace Gate
+  multi:
+  - name: ard/jp/mu09.ard
+  - name: ard/us/mu09.ard
+  - name: ard/fr/mu09.ard
+  - name: ard/gr/mu09.ard
+  - name: ard/it/mu09.ard
+  - name: ard/sp/mu09.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/mu09/evt.script
+- name: ard/mu10.ard #Antechamber
+  multi:
+  - name: ard/jp/mu10.ard
+  - name: ard/us/mu10.ard
+  - name: ard/fr/mu10.ard
+  - name: ard/gr/mu10.ard
+  - name: ard/it/mu10.ard
+  - name: ard/sp/mu10.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/mu10/evt.script
+- name: ard/nm00.ard #Halloween Town Square
+  multi:
+  - name: ard/jp/nm00.ard
+  - name: ard/us/nm00.ard
+  - name: ard/fr/nm00.ard
+  - name: ard/gr/nm00.ard
+  - name: ard/it/nm00.ard
+  - name: ard/sp/nm00.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/nm00/evt.script
+- name: ard/nm03.ard #Curly Hill
+  multi:
+  - name: ard/jp/nm03.ard
+  - name: ard/us/nm03.ard
+  - name: ard/fr/nm03.ard
+  - name: ard/gr/nm03.ard
+  - name: ard/it/nm03.ard
+  - name: ard/sp/nm03.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/nm03/evt.script
+- name: ard/nm06.ard #Candy Cane Lane
+  multi:
+  - name: ard/jp/nm06.ard
+  - name: ard/us/nm06.ard
+  - name: ard/fr/nm06.ard
+  - name: ard/gr/nm06.ard
+  - name: ard/it/nm06.ard
+  - name: ard/sp/nm06.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/nm06/evt.script
+- name: ard/nm07.ard #Christmas Tree Plaza
+  multi:
+  - name: ard/jp/nm07.ard
+  - name: ard/us/nm07.ard
+  - name: ard/fr/nm07.ard
+  - name: ard/gr/nm07.ard
+  - name: ard/it/nm07.ard
+  - name: ard/sp/nm07.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/nm07/evt.script
+- name: ard/nm09.ard #Shipping and Receiving
+  multi:
+  - name: ard/jp/nm09.ard
+  - name: ard/us/nm09.ard
+  - name: ard/fr/nm09.ard
+  - name: ard/gr/nm09.ard
+  - name: ard/it/nm09.ard
+  - name: ard/sp/nm09.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/nm09/evt.script
+- name: ard/nm10.ard #Wrapping Room
+  multi:
+  - name: ard/jp/nm10.ard
+  - name: ard/us/nm10.ard
+  - name: ard/fr/nm10.ard
+  - name: ard/gr/nm10.ard
+  - name: ard/it/nm10.ard
+  - name: ard/sp/nm10.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/nm10/evt.script
+- name: ard/tt01.ard #Roxas' Room (Skip intro cutscene)
+  multi:
+  - name: ard/jp/tt01.ard
+  - name: ard/us/tt01.ard
+  - name: ard/fr/tt01.ard
+  - name: ard/gr/tt01.ard
+  - name: ard/it/tt01.ard
+  - name: ard/sp/tt01.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt01/evt.script

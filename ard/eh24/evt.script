@@ -1,0 +1,14 @@
+Program 0x47
+Bgm 59 59
+BattleLevel 50
+AreaSettings 16 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World EH Area 0 Entrance 0 LocalSet 71 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0

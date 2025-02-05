@@ -1,6 +1,67 @@
+- Id: 0 #Donald
+  Character: 2
+  Hp: 42
+  Mp: 100
+  Ap: 100
+  Strength: 0
+  Magic: 0
+  Defense: 0
+  ArmorSlotMax: 2
+  AccessorySlotMax: 3
+  ItemSlotMax: 4
+  Items:
+  - 0x0A5 #Donald Fire
+  - 0x0A6 #Donald Blizzard
+  - 0x80A7 #Donald Thunder
+  - 0x80A8 #Donald Cure
+  - 0x0C7 #Fantasia
+  - 0x0C8 #Flare Force
+  - 0x195 #Draw
+  - 0x196 #Jackpot
+  - 0x197 #Lucky Lucky
+  - 0x198 #Fire Boost
+  - 0x199 #Blizzard Boost
+  - 0x19A #Thunder Boost
+  - 0x19C #MP Rage
+  - 0x1A5 #MP Hastera
+  - 0x1A1 #Auto Limit
+  - 0x1A3 #Hyper Healing
+  - 0x1A4 #Auto Healing
+  Padding: []
+- Id: 0 #Goofy
+  Character: 3
+  Hp: 72
+  Mp: 100
+  Ap: 100
+  Strength: 0
+  Magic: 0
+  Defense: 0
+  ArmorSlotMax: 3
+  AccessorySlotMax: 2
+  ItemSlotMax: 6
+  Items:
+  - 0x1A7 #Goofy Tornado
+  - 0x81AD #Goofy Bash
+  - 0x1A9 #Goofy Turbo
+  - 0x0C9 #Tornado Fusion
+  - 0x0CA #Teamwork
+  - 0x195 #Draw
+  - 0x196 #Jackpot
+  - 0x197 #Lucky Lucky
+  - 0x819B #Item Boost
+  - 0x19C #MP Rage
+  - 0x19E #Defender
+  - 0x21E #Damage Control
+  - 0x19F #Second Chance
+  - 0x1A0 #Once More
+  - 0x1A1 #Auto Limit
+  - 0x1A2 #Auto Change
+  - 0x1A3 #Hyper Healing
+  - 0x1A4 #Auto Healing
+  Padding: []
 - Id: 0 #Auron
   Character: 5
-  Hp: 45
+  Hp: 100
   Mp: 100
   Ap: 0
   Strength: 0
@@ -15,14 +76,82 @@
   - 32972
   - 33196
   - 32944
-  - 0x1A1
+  - 0x1A1 #Auto Limit
   - 33180
   - 33181
   - 33184
   Padding: []
+- Id: 0 #Mulan
+  Character: 6
+  Hp: 100
+  Mp: 100
+  Ap: 8
+  Strength: 0
+  Magic: 0
+  Defense: 0
+  ArmorSlotMax: 1
+  AccessorySlotMax: 1
+  ItemSlotMax: 3
+  Items:
+  - 33179
+  - 33173
+  - 0x1A3 #Hyper Healing
+  - 0x80CF #Dragonblaze
+  - 0x81B2 #Mushu Fire
+  - 0x81B3 #Flametongue
+  - 0x1A1 #Auto Limit
+  - 0x198 #Fire Boost
+  Padding: []
+- Id: 0 #Aladdin
+  Character: 7
+  Hp: 100
+  Mp: 100
+  Ap: 0
+  Strength: 0
+  Magic: 0
+  Defense: 0
+  ArmorSlotMax: 2
+  AccessorySlotMax: 0
+  ItemSlotMax: 5
+  Items:
+  - 32971
+  - 33194
+  - 33195
+  - 417
+  - 33179
+  - 33174
+  - 33181
+  - 33184
+  - 418
+  Padding: []
+- Id: 0 #Jack Sparrow
+  Character: 8
+  Hp: 100
+  Mp: 100
+  Ap: 0
+  Strength: 0
+  Magic: 0
+  Defense: 0
+  ArmorSlotMax: 1
+  AccessorySlotMax: 1
+  ItemSlotMax: 4
+  Items:
+  - 32978
+  - 33214
+  - 33215
+  - 33216
+  - 417
+  - 33179
+  - 33173
+  - 33173
+  - 33173
+  - 33175
+  - 414
+  - 420
+  Padding: []
 - Id: 0 #Beast
   Character: 9
-  Hp: 40
+  Hp: 100
   Mp: 100
   Ap: 0
   Strength: 0
@@ -32,22 +161,18 @@
   AccessorySlotMax: 1
   ItemSlotMax: 4
   Items:
-  - 32769
-  - 32769
-  - 32769
-  - 32769
   - 32973
   - 32945
   - 33198
-  - 0x1A1
+  - 0x1A1 #Auto Limit
   - 33179
   - 33183
   - 33182
   - 419
   Padding: []
-- Id: 0 #Simba
-  Character: 11
-  Hp: 60
+- Id: 0 #Jack Skellington
+  Character: 10
+  Hp: 100
   Mp: 100
   Ap: 0
   Strength: 0
@@ -57,18 +182,85 @@
   AccessorySlotMax: 2
   ItemSlotMax: 3
   Items:
-  - 32769
-  - 32769
-  - 32771
+  - 32974
+  - 33199
+  - 33200
+  - 33201
+  - 417
+  - 33189
+  - 33188
+  - 33175
+  - 33176
+  - 409
+  - 410
+  Padding: []
+- Id: 0 #Simba
+  Character: 11
+  Hp: 100
+  Mp: 100
+  Ap: 0
+  Strength: 0
+  Magic: 0
+  Defense: 0
+  ArmorSlotMax: 0
+  AccessorySlotMax: 2
+  ItemSlotMax: 3
+  Items:
   - 32977
   - 33207
   - 33208
   - 32958
-  - 0x1A1
+  - 0x1A1 #Auto Limit
   - 33180
   - 33182
   - 419
   - 420
+  Padding: []
+- Id: 0 #Tron
+  Character: 12
+  Hp: 100
+  Mp: 100
+  Ap: 8
+  Strength: 0
+  Magic: 0
+  Defense: 0
+  ArmorSlotMax: 1
+  AccessorySlotMax: 1
+  ItemSlotMax: 2
+  Items:
+  - 33179
+  - 33174
+  - 418
+  - 0x80D3 #Complete Compilement
+  - 0x81BC #Scouting Disk
+  - 0x80D7 #Pulsing Thunder
+  - 0x1A1 #Auto Limit
+  - 0x19A #Thunder Boost
+  - 0x19D #MP Haste
+  Padding: []
+- Id: 0 #Riku
+  Character: 13
+  Hp: 125
+  Mp: 100
+  Ap: 0
+  Strength: 0
+  Magic: 0
+  Defense: 0
+  ArmorSlotMax: 2
+  AccessorySlotMax: 1
+  ItemSlotMax: 6
+  Items:
+  - 32976
+  - 33206
+  - 33204
+  - 32955
+  - 417
+  - 33179
+  - 33182
+  - 33183
+  - 33184
+  - 33190
+  - 419
   Padding: []
 - Id: 0 #Lion Sora
   Character: 135

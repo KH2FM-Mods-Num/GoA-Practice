@@ -1,0 +1,93 @@
+Program 0x0D
+Party W_FRIEND
+Bgm 128 128
+BattleLevel 40
+AreaSettings 15 -1
+	SetJump Type 1 World HB Area 26 Entrance 21 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 1 World AL Area 14 Entrance 51 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 21 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 1 -1
+	SetProgressFlag 0x1C05
+	SetJump Type 1 World HB Area 26 Entrance 21 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "e_51"
+
+
+Program 0x6F
+Bgm 84 84
+BattleLevel 40
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 27 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World AL Area 0 Entrance 0 LocalSet 111 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 27 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0x11
+Bgm 128 128
+Layout "file/%s/al_ca.2ld"
+BattleLevel 40
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 1 World AL Area 14 Entrance 54 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 1 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "e_54"
+
+
+Program 0x56
+Bgm 128 128
+BattleLevel 40
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 22 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World AL Area 0 Entrance 0 LocalSet 86 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 22 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0x57
+Bgm 128 128
+BattleLevel 40
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World AL Area 0 Entrance 0 LocalSet 87 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0

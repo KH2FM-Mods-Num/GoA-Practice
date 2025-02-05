@@ -1,6 +1,11 @@
 title: GoA Practice v1.54.2
 description: Practice Mod
 assets:
+#Lua Script
+- name: scripts/F266B00B Practice.lua
+  method: copy
+  source:
+  - name: F266B00B Practice.lua
 #Various Stuff
 - name: 00battle.bin
   method: binarc
@@ -29,30 +34,35 @@ assets:
     source:
     - name: 00battle.bin/FmlvList.yml
       type: fmlv
+#Form Starting Weapons
+- name: 00common.bdx
+  method: bdscript
+  source:
+  - name: 00common.bdscript
 #Progress Flags
 - name: 00progress.bin
   method: binarc
   source:
+  - name: al
+    type: list
+    method: copy
+    source:
+    - name: 00progress.bin/al.bin
   - name: hb
     type: list
     method: copy
     source:
     - name: 00progress.bin/hb.bin
-#Various Stuff
-- name: 03system.bin
-  method: binarc
-  source:
-  - name: went #Implement New Weapon Models
+  - name: mu
     type: list
     method: copy
     source:
-      - name: 03system.bin/went.bin
-  - name: item #Implement New Pictures & Stats
+    - name: 00progress.bin/mu.bin
+  - name: nm
     type: list
-    method: listpatch
+    method: copy
     source:
-    - name: 03system.bin/ItemList.yml
-      type: item
+    - name: 00progress.bin/nm.bin
 #GoA Data Portal New Flag Requirements
 - name: obj/F_HB130.mdlx
   method: binarc
@@ -63,6 +73,111 @@ assets:
     source:
     - name: obj/F_HB130.bdscript
 #ARD Editing
+- name: ard/al00.ard #Agrabah
+  multi:
+  - name: ard/jp/al00.ard
+  - name: ard/us/al00.ard
+  - name: ard/fr/al00.ard
+  - name: ard/gr/al00.ard
+  - name: ard/it/al00.ard
+  - name: ard/sp/al00.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/al00/evt.script
+- name: ard/al03.ard #The Palace
+  multi:
+  - name: ard/jp/al03.ard
+  - name: ard/us/al03.ard
+  - name: ard/fr/al03.ard
+  - name: ard/gr/al03.ard
+  - name: ard/it/al03.ard
+  - name: ard/sp/al03.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/al03/evt.script
+- name: ard/al05.ard #Above Agrabah
+  multi:
+  - name: ard/jp/al05.ard
+  - name: ard/us/al05.ard
+  - name: ard/fr/al05.ard
+  - name: ard/gr/al05.ard
+  - name: ard/it/al05.ard
+  - name: ard/sp/al05.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/al05/evt.script
+- name: ard/al09.ard #Stone Guardians
+  multi:
+  - name: ard/jp/al09.ard
+  - name: ard/us/al09.ard
+  - name: ard/fr/al09.ard
+  - name: ard/gr/al09.ard
+  - name: ard/it/al09.ard
+  - name: ard/sp/al09.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/al09/evt.script
+- name: ard/al10.ard #Treasure Room
+  multi:
+  - name: ard/jp/al10.ard
+  - name: ard/us/al10.ard
+  - name: ard/fr/al10.ard
+  - name: ard/gr/al10.ard
+  - name: ard/it/al10.ard
+  - name: ard/sp/al10.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/al10/evt.script
+- name: ard/al13.ard #Chasm of Challenges
+  multi:
+  - name: ard/jp/al13.ard
+  - name: ard/us/al13.ard
+  - name: ard/fr/al13.ard
+  - name: ard/gr/al13.ard
+  - name: ard/it/al13.ard
+  - name: ard/sp/al13.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/al13/evt.script
+- name: ard/al14.ard #Sandswept Ruins
+  multi:
+  - name: ard/jp/al14.ard
+  - name: ard/us/al14.ard
+  - name: ard/fr/al14.ard
+  - name: ard/gr/al14.ard
+  - name: ard/it/al14.ard
+  - name: ard/sp/al14.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/al14/evt.script
 - name: ard/bb00.ard #Entrance Hall
   multi:
   - name: ard/jp/bb00.ard
@@ -183,6 +298,156 @@ assets:
     method: areadatascript
     source:
     - name: ard/bb15/evt.script
+- name: ard/eh10.ard #Hall of Empty Melodies (Lower)
+  multi:
+  - name: ard/jp/eh10.ard
+  - name: ard/us/eh10.ard
+  - name: ard/fr/eh10.ard
+  - name: ard/gr/eh10.ard
+  - name: ard/it/eh10.ard
+  - name: ard/sp/eh10.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/eh10/evt.script
+- name: ard/eh14.ard #Havoc's Divide
+  multi:
+  - name: ard/jp/eh14.ard
+  - name: ard/us/eh14.ard
+  - name: ard/fr/eh14.ard
+  - name: ard/gr/eh14.ard
+  - name: ard/it/eh14.ard
+  - name: ard/sp/eh14.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/eh14/evt.script
+- name: ard/eh15.ard #Addled Impasse
+  multi:
+  - name: ard/jp/eh15.ard
+  - name: ard/us/eh15.ard
+  - name: ard/fr/eh15.ard
+  - name: ard/gr/eh15.ard
+  - name: ard/it/eh15.ard
+  - name: ard/sp/eh15.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/eh15/evt.script
+- name: ard/eh19.ard #Memory's Contortion
+  multi:
+  - name: ard/jp/eh19.ard
+  - name: ard/us/eh19.ard
+  - name: ard/fr/eh19.ard
+  - name: ard/gr/eh19.ard
+  - name: ard/it/eh19.ard
+  - name: ard/sp/eh19.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/eh19/evt.script
+- name: ard/eh20.ard #The World of Nothing (Xemnas II)
+  multi:
+  - name: ard/jp/eh20.ard
+  - name: ard/us/eh20.ard
+  - name: ard/fr/eh20.ard
+  - name: ard/gr/eh20.ard
+  - name: ard/it/eh20.ard
+  - name: ard/sp/eh20.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/eh20/evt.script
+- name: ard/eh21.ard #Station of Awakening (Roxas)
+  multi:
+  - name: ard/jp/eh21.ard
+  - name: ard/us/eh21.ard
+  - name: ard/fr/eh21.ard
+  - name: ard/gr/eh21.ard
+  - name: ard/it/eh21.ard
+  - name: ard/sp/eh21.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/eh21/evt.script
+- name: ard/eh22.ard #The World of Nothing (Dragon Xemnas)
+  multi:
+  - name: ard/jp/eh22.ard
+  - name: ard/us/eh22.ard
+  - name: ard/fr/eh22.ard
+  - name: ard/gr/eh22.ard
+  - name: ard/it/eh22.ard
+  - name: ard/sp/eh22.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/eh22/evt.script
+- name: ard/eh23.ard #The World of Nothing (Armor Xemnas II)
+  multi:
+  - name: ard/jp/eh23.ard
+  - name: ard/us/eh23.ard
+  - name: ard/fr/eh23.ard
+  - name: ard/gr/eh23.ard
+  - name: ard/it/eh23.ard
+  - name: ard/sp/eh23.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/eh23/evt.script
+- name: ard/eh24.ard #The World of Nothing (Armor Xemnas I)
+  multi:
+  - name: ard/jp/eh24.ard
+  - name: ard/us/eh24.ard
+  - name: ard/fr/eh24.ard
+  - name: ard/gr/eh24.ard
+  - name: ard/it/eh24.ard
+  - name: ard/sp/eh24.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/eh24/evt.script
+- name: ard/eh25.ard #The World of Nothing (Core)
+  multi:
+  - name: ard/jp/eh25.ard
+  - name: ard/us/eh25.ard
+  - name: ard/fr/eh25.ard
+  - name: ard/gr/eh25.ard
+  - name: ard/it/eh25.ard
+  - name: ard/sp/eh25.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/eh25/evt.script
 - name: ard/hb26.ard #Garden of Assemblage (Various Stuff)
   multi:
   - name: ard/jp/hb26.ard
@@ -293,6 +558,21 @@ assets:
     method: areadatascript
     source:
     - name: ard/hb32/evt.script
+- name: ard/hb33.ard #Station of Remembrance
+  multi:
+  - name: ard/jp/hb33.ard
+  - name: ard/us/hb33.ard
+  - name: ard/fr/hb33.ard
+  - name: ard/gr/hb33.ard
+  - name: ard/it/hb33.ard
+  - name: ard/sp/hb33.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb33/evt.script
 - name: ard/mu01.ard #Encampment
   multi:
   - name: ard/jp/mu01.ard
@@ -503,6 +783,96 @@ assets:
     method: areadatascript
     source:
     - name: ard/nm10/evt.script
+- name: ard/tr01.ard #Canyon
+  multi:
+  - name: ard/jp/tr01.ard
+  - name: ard/us/tr01.ard
+  - name: ard/fr/tr01.ard
+  - name: ard/gr/tr01.ard
+  - name: ard/it/tr01.ard
+  - name: ard/sp/tr01.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tr01/evt.script
+- name: ard/tr02.ard #Game Grid
+  multi:
+  - name: ard/jp/tr02.ard
+  - name: ard/us/tr02.ard
+  - name: ard/fr/tr02.ard
+  - name: ard/gr/tr02.ard
+  - name: ard/it/tr02.ard
+  - name: ard/sp/tr02.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tr02/evt.script
+- name: ard/tr03.ard #Dataspace
+  multi:
+  - name: ard/jp/tr03.ard
+  - name: ard/us/tr03.ard
+  - name: ard/fr/tr03.ard
+  - name: ard/gr/tr03.ard
+  - name: ard/it/tr03.ard
+  - name: ard/sp/tr03.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tr03/evt.script
+- name: ard/tr04.ard #I/O Tower Hallway
+  multi:
+  - name: ard/jp/tr04.ard
+  - name: ard/us/tr04.ard
+  - name: ard/fr/tr04.ard
+  - name: ard/gr/tr04.ard
+  - name: ard/it/tr04.ard
+  - name: ard/sp/tr04.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tr04/evt.script
+- name: ard/tr07.ard #Solar Sailer
+  multi:
+  - name: ard/jp/tr07.ard
+  - name: ard/us/tr07.ard
+  - name: ard/fr/tr07.ard
+  - name: ard/gr/tr07.ard
+  - name: ard/it/tr07.ard
+  - name: ard/sp/tr07.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tr07/evt.script
+- name: ard/tr09.ard #Central Computer Core
+  multi:
+  - name: ard/jp/tr09.ard
+  - name: ard/us/tr09.ard
+  - name: ard/fr/tr09.ard
+  - name: ard/gr/tr09.ard
+  - name: ard/it/tr09.ard
+  - name: ard/sp/tr09.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tr09/evt.script
 - name: ard/tt01.ard #Roxas' Room (Skip intro cutscene)
   multi:
   - name: ard/jp/tt01.ard

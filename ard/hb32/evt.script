@@ -1,13 +1,27 @@
 Program 0x73
 Bgm 63 63
 AreaSettings 16 -1
-	SetUnk05 0x1
-	SetJump Type 1 World HB Area 26 Entrance 27 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 29 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HB Area 0 Entrance 0 LocalSet 115 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 29 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 Program 0x92
 Bgm 63 63
 AreaSettings 16 -1
-	SetUnk05 0x1
+	SetJump Type 1 World HB Area 26 Entrance 1 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HB Area 0 Entrance 0 LocalSet 146 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
 	SetJump Type 1 World HB Area 26 Entrance 1 LocalSet 0 FadeType 1
 	SetPartyMenu 0

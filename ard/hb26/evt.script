@@ -122,7 +122,7 @@ AreaSettings 171 -1
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 21 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -133,66 +133,74 @@ Spawn "e_01"
 
 
 Program 0x02
-AreaSettings 160 -1
-	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 73 FadeType 1
-	SetPartyMenu 0
-
 AreaSettings 161 -1
+	SetProgressFlag 0x2018
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 74 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 162 -1
+	SetProgressFlag 0x2000
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 72 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 163 -1
-	SetProgressFlag 0x2010
+	SetProgressFlag 0x2001
 	SetJump Type 1 World MU Area 9 Entrance 0 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 164 -1
+	SetProgressFlag 0x2000
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 71 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 165 -1
+	SetProgressFlag 0x2018
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 75 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 166 -1
+	SetProgressFlag 0x2000
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 70 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 167 -1
+	SetProgressFlag 0x2018
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 76 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 168 -1
+	SetProgressFlag 0x2000
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 80 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 169 -1
+	SetProgressFlag 0x2018
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 81 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 170 -1
+	SetProgressFlag 0x2000
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 69 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 171 -1
+	SetProgressFlag 0x2018
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 78 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 172 -1
+	SetProgressFlag 0x2000
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 68 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 173 -1
+	SetProgressFlag 0x2018
 	SetJump Type 2 World MU Area 0 Entrance 0 LocalSet 79 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 22 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -217,7 +225,7 @@ AreaSettings 163 -1
 
 AreaSettings 164 -1
 	SetProgressFlag 0x1438
-	SetJump Type 1 World BB Area 12 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World BB Area 12 Entrance 50 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 165 -1
@@ -242,7 +250,7 @@ AreaSettings 169 -1
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -254,40 +262,52 @@ Spawn "e_03"
 
 Program 0x04
 AreaSettings 161 -1
+	SetProgressFlag 0x383A
 	SetJump Type 2 World NM Area 0 Entrance 0 LocalSet 62 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 162 -1
+	SetProgressFlag 0x3800
 	SetJump Type 2 World NM Area 0 Entrance 0 LocalSet 55 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 163 -1
+	SetProgressFlag 0x383A
 	SetJump Type 2 World NM Area 0 Entrance 0 LocalSet 60 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 164 -1
+	SetProgressFlag 0x3800
 	SetJump Type 2 World NM Area 0 Entrance 0 LocalSet 52 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 165 -1
-	SetJump Type 2 World NM Area 0 Entrance 0 LocalSet 64 FadeType 1
+	SetProgressFlag 0x383A
+	SetJump Type 2 World NM Area 0 Entrance 0 LocalSet 72 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 166 -1
+	SetProgressFlag 0x3800
 	SetJump Type 2 World NM Area 0 Entrance 0 LocalSet 53 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 167 -1
-	SetJump Type 2 World HB Area 0 Entrance 0 LocalSet 115 FadeType 1
+	SetProgressFlag 0x383A
+	SetJump Type 2 World NM Area 0 Entrance 0 LocalSet 64 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 168 -1
+	SetProgressFlag 0x3800
 	SetJump Type 2 World NM Area 0 Entrance 0 LocalSet 51 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 169 -1
+	SetJump Type 2 World HB Area 0 Entrance 0 LocalSet 115 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 24 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -299,7 +319,8 @@ Spawn "e_04"
 
 Program 0x05
 AreaSettings 161 -1
-	SetJump Type 1 World AL Area 14 Entrance 0 LocalSet 0 FadeType 1
+	SetProgressFlag 0x1C01
+	SetJump Type 1 World AL Area 14 Entrance 51 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 162 -1
@@ -315,7 +336,8 @@ AreaSettings 164 -1
 	SetPartyMenu 0
 
 AreaSettings 165 -1
-	SetJump Type 1 World AL Area 14 Entrance 0 LocalSet 0 FadeType 1
+	SetProgressFlag 0x1C02
+	SetJump Type 1 World AL Area 14 Entrance 54 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 166 -1
@@ -335,7 +357,8 @@ AreaSettings 169 -1
 	SetPartyMenu 0
 
 AreaSettings 170 -1
-	SetJump Type 1 World AL Area 9 Entrance 0 LocalSet 0 FadeType 1
+	SetProgressFlag 0x1C00
+	SetJump Type 1 World AL Area 9 Entrance 51 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 171 -1
@@ -348,7 +371,7 @@ AreaSettings 172 -1
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -409,7 +432,7 @@ AreaSettings 172 -1
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 26 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -442,7 +465,7 @@ AreaSettings 165 -1
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 27 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -499,7 +522,7 @@ AreaSettings 171 -1
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 28 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -564,7 +587,7 @@ AreaSettings 173 -1
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 29 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -613,7 +636,7 @@ AreaSettings 169 -1
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 30 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -670,7 +693,7 @@ AreaSettings 171 -1
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 31 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -710,7 +733,7 @@ AreaSettings 167 -1
 	SetPartyMenu 0
 
 AreaSettings 168 -1
-	SetJump Type 2 World TR Area 0 Entrance 0 LocalSet 62 FadeType 1
+	SetJump Type 2 World TR Area 0 Entrance 0 LocalSet 63 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 169 -1
@@ -723,7 +746,7 @@ AreaSettings 170 -1
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 32 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101
@@ -788,7 +811,7 @@ AreaSettings 173 -1
 
 AreaSettings 1 100
 	SetProgressFlag 0x1000
-	SetJump Type 1 World HB Area 26 Entrance 0 LocalSet 0 FadeType 1
+	SetJump Type 1 World HB Area 26 Entrance 33 LocalSet 0 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 1 101

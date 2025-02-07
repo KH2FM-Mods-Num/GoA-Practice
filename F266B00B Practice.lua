@@ -718,20 +718,19 @@ if Place == 0x1A04 then
 	if RNG == 0 then
 		WriteByte(Save+0x1CF8,math.random(2))
 	end
-	print(GoAWorld)
-	if GoAWorld == 0x00 then
+	if GoAWorld == 0 then
 		GoAMusic = 0x89 --A Twinkle in the Sky
 		WriteByte(Save+0x1CF8,0) --Reset RNG
-	elseif GoAWorld == 0x01 then
+	elseif GoAWorld == 1 then
 		GoAMusic = 0x36 --Sacred Moon
 		MemtAddress = BAR(Sys3,0x08,0x594)
-	elseif GoAWorld == 0x02 then
+	elseif GoAWorld == 2 then
 		GoAMusic = 0x74 --The Home of Dragons
 		MemtAddress = BAR(Sys3,0x08,0x560)
-	elseif GoAWorld == 0x03 then
+	elseif GoAWorld == 3 then
 		GoAMusic = 0x65 --Waltz of the Damned
 		MemtAddress = BAR(Sys3,0x08,0x4F8)
-	elseif GoAWorld == 0x04 then
+	elseif GoAWorld == 4 then
 		if RNG == 1 then
 			GoAMusic = 0x90 --This is Halloween
 			MemtAddress = BAR(Sys3,0x08,0x45C)
@@ -739,14 +738,32 @@ if Place == 0x1A04 then
 			GoAMusic = 0x40 --What a Surprise?!
 			MemtAddress = BAR(Sys3,0x08,0x490)
 		end
-	elseif GoAWorld == 0x05 then
+	elseif GoAWorld == 5 then
 		GoAMusic = 0x7F --A Day in Agrabah
 		MemtAddress = BAR(Sys3,0x08,0x428)
-	elseif GoAWorld == 0x11 then
+	elseif GoAWorld == 7 then
+		GoAMusic = 0xBA --Adventures in the Savannah
+		MemtAddress = BAR(Sys3,0x08,0x700)
+	elseif GoAWorld == 9 then
+		GoAMusic = 0x98 --Reviving Hollow Bastion
+	elseif GoAWorld == 10 then
+		GoAMusic = 0x9A --Nights of the Cursed
+		MemtAddress = BAR(Sys3,0x08,0x288)
+	elseif GoAWorld == 11 then
+		if RNG == 1 then
+			GoAMusic = 0x8F --Mickey Mouse Club March
+		elseif RNG == 2 then
+			GoAMusic = 0xBD --Monochrome Dreams
+			MemtAddress = BAR(Sys3,0x08,0x6CC)
+		end
+	elseif GoAWorld == 12 then
 		GoAMusic = 0x87 --Space Paranoids
 		MemtAddress = BAR(Sys3,0x08,0x698)
+	elseif GoAWorld == 25 then
+		GoAMusic = 0x44 --Cavern of Remembrance
 	end
 	WriteShort(BAR(Sys3,0x05,0x22A4),GoAMusic,OnPC)
+	WriteShort(BAR(Sys3,0x05,0x22A6),0,OnPC)
 	--Change guest party members
 	local Party = Save + 0x3544
 	local Costume = BAR(Sys3,0x08,0x150)
@@ -755,7 +772,7 @@ if Place == 0x1A04 then
 	if GoAWorld == 0x04 and RNG == 2 then --Special case for Santa Jack
 		WriteShort(Costume+6,0x060)
 	end
-	if MemtAddress == BAR(Sys3,0x08,0x018) then --No Guest
+	if MemtAddress == BAR(Sys3,0x08,0x018) or MemtAddress == BAR(Sys3,0x08,0x6CC) then --No Guest
 		WriteInt(Party,0x12020100)
 	elseif MemtAddress == 0 then --Roxas
 		WriteInt(Party,0x12121200)
@@ -778,7 +795,14 @@ end
 --MSN Editing
 if ReadInt(MSN+4,OnPC) > 1 then --MSN is loaded
 	BitNot(BAR(MSN,0x01,0x05),0x10,OnPC) --Disable Retry
-	WriteByte(BAR(MSN,0x01,0x08),2,OnPC) --Change pause menu
+	local MSNType = ReadByte(BAR(MSN,0x01,0x08),OnPC)
+	--Change MSNType to Minigame
+	if MSNType == 0 then --Can access equipment menu
+	elseif MSNType == 5 or MSNType == 20 or MSNType == 25 then --No help prompt
+		WriteByte(BAR(MSN,0x01,0x08),25,OnPC)
+	else --Has help prompt
+		WriteByte(BAR(MSN,0x01,0x08),2,OnPC)
+	end
 	WriteByte(BAR(MSN,0x01,0x0D),0,OnPC) --Remove bonus level
 end
 end

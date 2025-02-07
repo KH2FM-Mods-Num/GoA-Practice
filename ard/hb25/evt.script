@@ -1,0 +1,59 @@
+Program 0x01
+Party DEFAULT
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 21 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 1 World HB Area 25 Entrance 0 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 21 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 1 -1
+	SetJump Type 1 World HB Area 26 Entrance 21 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0x02
+Party DEFAULT
+AreaSettings 1 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 1 World HB Area 25 Entrance 21 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "b_80"
+
+
+Program 0x03
+Party DEFAULT
+AreaSettings 1 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 1 World HB Area 25 Entrance 22 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "b_80"

@@ -1,0 +1,51 @@
+Program 0x35
+Bgm 155 155
+BattleLevel 37
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World CA Area 0 Entrance 0 LocalSet 53 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0x34
+Bgm 155 155
+BattleLevel 20
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 28 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 15 -1
+	SetJump Type 1 World HB Area 26 Entrance 28 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World CA Area 0 Entrance 0 LocalSet 52 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 28 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0x36
+Bgm 115 115
+MapScript 26
+BattleLevel 37
+AreaSettings 16 -1
+	SetJump Type 1 World HB Area 26 Entrance 29 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World CA Area 0 Entrance 0 LocalSet 54 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 29 LocalSet 0 FadeType 1
+	SetPartyMenu 0

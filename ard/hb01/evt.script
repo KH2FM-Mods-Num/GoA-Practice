@@ -1,0 +1,13 @@
+Program 0x4B
+Bgm 188 188
+AreaSettings 16 -1
+	SetJump Type 1 World HB Area 26 Entrance 33 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HB Area 0 Entrance 0 LocalSet 75 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 33 LocalSet 0 FadeType 1
+	SetPartyMenu 0

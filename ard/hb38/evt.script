@@ -1,0 +1,28 @@
+Program 0x96
+Bgm 63 63
+AreaSettings 16 -1
+	SetJump Type 1 World HB Area 26 Entrance 1 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HB Area 0 Entrance 0 LocalSet 150 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 1 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0x91
+Bgm 63 63
+AreaSettings 16 -1
+	SetJump Type 1 World HB Area 26 Entrance 31 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HB Area 0 Entrance 0 LocalSet 145 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 31 LocalSet 0 FadeType 1
+	SetPartyMenu 0

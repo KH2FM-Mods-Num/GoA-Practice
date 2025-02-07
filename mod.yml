@@ -48,6 +48,21 @@ assets:
     method: copy
     source:
     - name: 00progress.bin/al.bin
+  - name: ca
+    type: list
+    method: copy
+    source:
+    - name: 00progress.bin/ca.bin
+  - name: dc
+    type: list
+    method: copy
+    source:
+    - name: 00progress.bin/dc.bin
+  - name: eh
+    type: list
+    method: copy
+    source:
+    - name: 00progress.bin/eh.bin
   - name: hb
     type: list
     method: copy
@@ -298,6 +313,156 @@ assets:
     method: areadatascript
     source:
     - name: ard/bb15/evt.script
+- name: ard/ca01.ard #Harbor
+  multi:
+  - name: ard/jp/ca01.ard
+  - name: ard/us/ca01.ard
+  - name: ard/fr/ca01.ard
+  - name: ard/gr/ca01.ard
+  - name: ard/it/ca01.ard
+  - name: ard/sp/ca01.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/ca01/evt.script
+- name: ard/ca02.ard #Town
+  multi:
+  - name: ard/jp/ca02.ard
+  - name: ard/us/ca02.ard
+  - name: ard/fr/ca02.ard
+  - name: ard/gr/ca02.ard
+  - name: ard/it/ca02.ard
+  - name: ard/sp/ca02.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/ca02/evt.script
+- name: ard/ca03.ard #The Interceptor
+  multi:
+  - name: ard/jp/ca03.ard
+  - name: ard/us/ca03.ard
+  - name: ard/fr/ca03.ard
+  - name: ard/gr/ca03.ard
+  - name: ard/it/ca03.ard
+  - name: ard/sp/ca03.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/ca03/evt.script
+- name: ard/ca07.ard #The Interceptor (Medallion)
+  multi:
+  - name: ard/jp/ca07.ard
+  - name: ard/us/ca07.ard
+  - name: ard/fr/ca07.ard
+  - name: ard/gr/ca07.ard
+  - name: ard/it/ca07.ard
+  - name: ard/sp/ca07.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/ca07/evt.script
+- name: ard/ca09.ard #Cave Mouth
+  multi:
+  - name: ard/jp/ca09.ard
+  - name: ard/us/ca09.ard
+  - name: ard/fr/ca09.ard
+  - name: ard/gr/ca09.ard
+  - name: ard/it/ca09.ard
+  - name: ard/sp/ca09.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/ca09/evt.script
+- name: ard/ca10.ard #Treasure Heap
+  multi:
+  - name: ard/jp/ca10.ard
+  - name: ard/us/ca10.ard
+  - name: ard/fr/ca10.ard
+  - name: ard/gr/ca10.ard
+  - name: ard/it/ca10.ard
+  - name: ard/sp/ca10.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/ca10/evt.script
+- name: ard/ca18.ard #The Black Pearl (to Port Royal)
+  multi:
+  - name: ard/jp/ca18.ard
+  - name: ard/us/ca18.ard
+  - name: ard/fr/ca18.ard
+  - name: ard/gr/ca18.ard
+  - name: ard/it/ca18.ard
+  - name: ard/sp/ca18.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/ca18/evt.script
+- name: ard/dc00.ard #Audience Chamber
+  multi:
+  - name: ard/jp/dc00.ard
+  - name: ard/us/dc00.ard
+  - name: ard/fr/dc00.ard
+  - name: ard/gr/dc00.ard
+  - name: ard/it/dc00.ard
+  - name: ard/sp/dc00.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/dc00/evt.script
+- name: ard/dc02.ard #Colonnade
+  multi:
+  - name: ard/jp/dc02.ard
+  - name: ard/us/dc02.ard
+  - name: ard/fr/dc02.ard
+  - name: ard/gr/dc02.ard
+  - name: ard/it/dc02.ard
+  - name: ard/sp/dc02.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/dc02/evt.script
+- name: ard/dc07.ard #Gathering Place
+  multi:
+  - name: ard/jp/dc07.ard
+  - name: ard/us/dc07.ard
+  - name: ard/fr/dc07.ard
+  - name: ard/gr/dc07.ard
+  - name: ard/it/dc07.ard
+  - name: ard/sp/dc07.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/dc07/evt.script
 - name: ard/eh10.ard #Hall of Empty Melodies (Lower)
   multi:
   - name: ard/jp/eh10.ard
@@ -448,7 +613,177 @@ assets:
     method: areadatascript
     source:
     - name: ard/eh25/evt.script
-- name: ard/hb26.ard #Garden of Assemblage (Various Stuff)
+- name: ard/hb01.ard #The Dark Depths
+  multi:
+  - name: ard/jp/hb01.ard
+  - name: ard/us/hb01.ard
+  - name: ard/fr/hb01.ard
+  - name: ard/gr/hb01.ard
+  - name: ard/it/hb01.ard
+  - name: ard/sp/hb01.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb01/evt.script
+- name: ard/hb04.ard #Castle Gate
+  multi:
+  - name: ard/jp/hb04.ard
+  - name: ard/us/hb04.ard
+  - name: ard/fr/hb04.ard
+  - name: ard/gr/hb04.ard
+  - name: ard/it/hb04.ard
+  - name: ard/sp/hb04.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb04/evt.script
+- name: ard/hb08.ard #Borough
+  multi:
+  - name: ard/jp/hb08.ard
+  - name: ard/us/hb08.ard
+  - name: ard/fr/hb08.ard
+  - name: ard/gr/hb08.ard
+  - name: ard/it/hb08.ard
+  - name: ard/sp/hb08.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb08/evt.script
+- name: ard/hb09.ard #Bailey (Intact)
+  multi:
+  - name: ard/jp/hb09.ard
+  - name: ard/us/hb09.ard
+  - name: ard/fr/hb09.ard
+  - name: ard/gr/hb09.ard
+  - name: ard/it/hb09.ard
+  - name: ard/sp/hb09.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb09/evt.script
+- name: ard/hb16.ard #Ravine Trail
+  multi:
+  - name: ard/jp/hb16.ard
+  - name: ard/us/hb16.ard
+  - name: ard/fr/hb16.ard
+  - name: ard/gr/hb16.ard
+  - name: ard/it/hb16.ard
+  - name: ard/sp/hb16.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb16/evt.script
+- name: ard/hb17.ard #The Great Maw (1000 Heartless)
+  multi:
+  - name: ard/jp/hb17.ard
+  - name: ard/us/hb17.ard
+  - name: ard/fr/hb17.ard
+  - name: ard/gr/hb17.ard
+  - name: ard/it/hb17.ard
+  - name: ard/sp/hb17.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb17/evt.script
+- name: ard/hb18.ard #Restoration Site (Destroyed)
+  multi:
+  - name: ard/jp/hb18.ard
+  - name: ard/us/hb18.ard
+  - name: ard/fr/hb18.ard
+  - name: ard/gr/hb18.ard
+  - name: ard/it/hb18.ard
+  - name: ard/sp/hb18.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb18/evt.script
+- name: ard/hb20.ard #Corridors (Fight)
+  multi:
+  - name: ard/jp/hb20.ard
+  - name: ard/us/hb20.ard
+  - name: ard/fr/hb20.ard
+  - name: ard/gr/hb20.ard
+  - name: ard/it/hb20.ard
+  - name: ard/sp/hb20.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb20/evt.script
+- name: ard/hb22.ard #Mining Area
+  multi:
+  - name: ard/jp/hb22.ard
+  - name: ard/us/hb22.ard
+  - name: ard/fr/hb22.ard
+  - name: ard/gr/hb22.ard
+  - name: ard/it/hb22.ard
+  - name: ard/sp/hb22.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb22/evt.script
+- name: ard/hb24.ard #Mineshaft
+  multi:
+  - name: ard/jp/hb24.ard
+  - name: ard/us/hb24.ard
+  - name: ard/fr/hb24.ard
+  - name: ard/gr/hb24.ard
+  - name: ard/it/hb24.ard
+  - name: ard/sp/hb24.ard
+  method: binarc
+  source:
+  - name: m_10 #Softlock prevention
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb24/m_10.yml
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb24/evt.script
+- name: ard/hb25.ard #Transport to Remembrance
+  multi:
+  - name: ard/jp/hb25.ard
+  - name: ard/us/hb25.ard
+  - name: ard/fr/hb25.ard
+  - name: ard/gr/hb25.ard
+  - name: ard/it/hb25.ard
+  - name: ard/sp/hb25.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb25/evt.script
+- name: ard/hb26.ard #Garden of Assemblage
   multi:
   - name: ard/jp/hb26.ard
   - name: ard/us/hb26.ard
@@ -543,6 +878,11 @@ assets:
     method: spawnpoint
     source:
     - name: ard/hb26/e_13.yml
+  - name: e_25
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_25.yml
 - name: ard/hb32.ard #The Old Mansion (Vexen)
   multi:
   - name: ard/jp/hb32.ard
@@ -573,6 +913,81 @@ assets:
     method: areadatascript
     source:
     - name: ard/hb33/evt.script
+- name: ard/hb38.ard #Station of Oblivion
+  multi:
+  - name: ard/jp/hb38.ard
+  - name: ard/us/hb38.ard
+  - name: ard/fr/hb38.ard
+  - name: ard/gr/hb38.ard
+  - name: ard/it/hb38.ard
+  - name: ard/sp/hb38.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb38/evt.script
+- name: ard/lk02.ard #The King's Den
+  multi:
+  - name: ard/jp/lk02.ard
+  - name: ard/us/lk02.ard
+  - name: ard/fr/lk02.ard
+  - name: ard/gr/lk02.ard
+  - name: ard/it/lk02.ard
+  - name: ard/sp/lk02.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/lk02/evt.script
+- name: ard/lk05.ard #Elephant Graveyard
+  multi:
+  - name: ard/jp/lk05.ard
+  - name: ard/us/lk05.ard
+  - name: ard/fr/lk05.ard
+  - name: ard/gr/lk05.ard
+  - name: ard/it/lk05.ard
+  - name: ard/sp/lk05.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/lk05/evt.script
+- name: ard/lk14.ard #Scar's Darkness
+  multi:
+  - name: ard/jp/lk14.ard
+  - name: ard/us/lk14.ard
+  - name: ard/fr/lk14.ard
+  - name: ard/gr/lk14.ard
+  - name: ard/it/lk14.ard
+  - name: ard/sp/lk14.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/lk14/evt.script
+- name: ard/lk15.ard #The Savannah (Groundshaker)
+  multi:
+  - name: ard/jp/lk15.ard
+  - name: ard/us/lk15.ard
+  - name: ard/fr/lk15.ard
+  - name: ard/gr/lk15.ard
+  - name: ard/it/lk15.ard
+  - name: ard/sp/lk15.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/lk15/evt.script
 - name: ard/mu01.ard #Encampment
   multi:
   - name: ard/jp/mu01.ard
@@ -888,3 +1303,108 @@ assets:
     method: areadatascript
     source:
     - name: ard/tt01/evt.script
+- name: ard/wi01.ard #Pier
+  multi:
+  - name: ard/jp/wi01.ard
+  - name: ard/us/wi01.ard
+  - name: ard/fr/wi01.ard
+  - name: ard/gr/wi01.ard
+  - name: ard/it/wi01.ard
+  - name: ard/sp/wi01.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/wi01/evt.script
+- name: ard/wi02.ard #Waterway
+  multi:
+  - name: ard/jp/wi02.ard
+  - name: ard/us/wi02.ard
+  - name: ard/fr/wi02.ard
+  - name: ard/gr/wi02.ard
+  - name: ard/it/wi02.ard
+  - name: ard/sp/wi02.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/wi02/evt.script
+- name: ard/wi03.ard #Wharf
+  multi:
+  - name: ard/jp/wi03.ard
+  - name: ard/us/wi03.ard
+  - name: ard/fr/wi03.ard
+  - name: ard/gr/wi03.ard
+  - name: ard/it/wi03.ard
+  - name: ard/sp/wi03.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/wi03/evt.script
+- name: ard/wi04.ard #Lilliput
+  multi:
+  - name: ard/jp/wi04.ard
+  - name: ard/us/wi04.ard
+  - name: ard/fr/wi04.ard
+  - name: ard/gr/wi04.ard
+  - name: ard/it/wi04.ard
+  - name: ard/sp/wi04.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/wi04/evt.script
+- name: ard/wi05.ard #Building Site
+  multi:
+  - name: ard/jp/wi05.ard
+  - name: ard/us/wi05.ard
+  - name: ard/fr/wi05.ard
+  - name: ard/gr/wi05.ard
+  - name: ard/it/wi05.ard
+  - name: ard/sp/wi05.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/wi05/evt.script
+- name: ard/wi06.ard #Scene of the Fire
+  multi:
+  - name: ard/jp/wi06.ard
+  - name: ard/us/wi06.ard
+  - name: ard/fr/wi06.ard
+  - name: ard/gr/wi06.ard
+  - name: ard/it/wi06.ard
+  - name: ard/sp/wi06.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/wi06/evt.script
+- name: ard/wi07.ard #Mickey's House
+  multi:
+  - name: ard/jp/wi07.ard
+  - name: ard/us/wi07.ard
+  - name: ard/fr/wi07.ard
+  - name: ard/gr/wi07.ard
+  - name: ard/it/wi07.ard
+  - name: ard/sp/wi07.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/wi07/evt.script

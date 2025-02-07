@@ -1,0 +1,21 @@
+Program 0x01
+Party NO_FRIEND
+BattleLevel 18
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 30 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 1 World DC Area 2 Entrance 1 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 30 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 1 -1
+	SetJump Type 1 World HB Area 26 Entrance 30 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "e_01"
+Spawn "e_50"

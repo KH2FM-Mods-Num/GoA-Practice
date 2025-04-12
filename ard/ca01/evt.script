@@ -36,7 +36,6 @@ AreaSettings 141 -1
 
 Program 0x36
 Bgm 115 115
-MapScript 26
 BattleLevel 37
 AreaSettings 16 -1
 	SetJump Type 1 World HB Area 26 Entrance 29 LocalSet 0 FadeType 1

@@ -1,0 +1,28 @@
+Program 0x42
+AreaSettings 0 -1
+	SetEvent "901" Type 2
+	SetJump Type 1 World HB Area 26 Entrance 24 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World LM Area 0 Entrance 0 LocalSet 66 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 24 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0x46
+AreaSettings 0 -1
+	SetEvent "905" Type 2
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World LM Area 0 Entrance 0 LocalSet 70 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0

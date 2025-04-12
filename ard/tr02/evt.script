@@ -28,5 +28,3 @@ AreaSettings 139 -1
 AreaSettings 141 -1
 	SetJump Type 1 World HB Area 26 Entrance 22 LocalSet 0 FadeType 1
 	SetPartyMenu 0
-
-

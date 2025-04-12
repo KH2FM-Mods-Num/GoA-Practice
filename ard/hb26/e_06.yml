@@ -225,24 +225,6 @@
     SpawnRange: 0
     Level: 0
     Medal: 0
-  - ObjectId: 2499
-    PositionX: 1112.5
-    PositionY: -330
-    PositionZ: 808.65301513671875
-    RotationX: 0
-    RotationY: -0.93440687656402588
-    RotationZ: 0
-    SpawnType: 0
-    SpawnArgument: 0
-    Serial: 20
-    Argument1: 13
-    Argument2: 0
-    ReactionCommand: 1901
-    SpawnDelay: 0
-    Command: 687
-    SpawnRange: 0
-    Level: 0
-    Medal: 0
   EventActivators: []
   WalkPath: []
   ReturnParameters: []

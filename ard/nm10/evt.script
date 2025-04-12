@@ -7,7 +7,7 @@ AreaSettings 7 -1
 	SetPartyMenu 0
 
 AreaSettings 139 -1
-	SetJump Type 2 World HB Area 0 Entrance 0 LocalSet 62 FadeType 1
+	SetJump Type 2 World NM Area 0 Entrance 0 LocalSet 62 FadeType 1
 	SetPartyMenu 0
 
 AreaSettings 141 -1

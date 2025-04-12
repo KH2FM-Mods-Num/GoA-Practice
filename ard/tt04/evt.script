@@ -1,0 +1,81 @@
+Program 0x50
+Bgm 121 121
+BattleLevel 28
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 22 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World TT Area 0 Entrance 0 LocalSet 80 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 22 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0xB6
+Bgm 53 53
+BattleLevel 47
+AreaSettings 139 -1
+	SetJump Type 2 World TT Area 0 Entrance 0 LocalSet 182 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 27 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "991_"
+Spawn "990_"
+
+
+Program 0xB7
+Bgm 53 53
+BattleLevel 47
+AreaSettings 139 -1
+	SetJump Type 2 World TT Area 0 Entrance 0 LocalSet 183 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 29 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "990_"
+
+
+Program 0xB8
+Bgm 53 53
+BattleLevel 47
+AreaSettings 139 -1
+	SetJump Type 2 World TT Area 0 Entrance 0 LocalSet 184 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 31 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "992_"
+Spawn "990_"
+
+
+Program 0xB5
+Bgm 119 119
+BattleLevel 2
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 32 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 15 -1
+	SetJump Type 1 World HB Area 26 Entrance 32 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World TT Area 0 Entrance 0 LocalSet 181 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 32 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "e55_"
+Spawn "f55_"

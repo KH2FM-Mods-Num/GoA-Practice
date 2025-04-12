@@ -78,6 +78,11 @@ assets:
     method: copy
     source:
     - name: 00progress.bin/nm.bin
+  - name: tt
+    type: list
+    method: copy
+    source:
+    - name: 00progress.bin/tt.bin
 #GoA Data Portal New Flag Requirements
 - name: obj/F_HB130.mdlx
   method: binarc
@@ -878,6 +883,21 @@ assets:
     method: spawnpoint
     source:
     - name: ard/hb26/e_13.yml
+  - name: e_14
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_14.yml
+  - name: e_15
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_15.yml
+  - name: e_22
+    type: areadataspawn
+    method: spawnpoint
+    source:
+    - name: ard/hb26/e_22.yml
   - name: e_25
     type: areadataspawn
     method: spawnpoint
@@ -913,6 +933,21 @@ assets:
     method: areadatascript
     source:
     - name: ard/hb33/evt.script
+- name: ard/hb34.ard #Destiny Island (Zexion)
+  multi:
+  - name: ard/jp/hb34.ard
+  - name: ard/us/hb34.ard
+  - name: ard/fr/hb34.ard
+  - name: ard/gr/hb34.ard
+  - name: ard/it/hb34.ard
+  - name: ard/sp/hb34.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/hb34/evt.script
 - name: ard/hb38.ard #Station of Oblivion
   multi:
   - name: ard/jp/hb38.ard
@@ -928,6 +963,156 @@ assets:
     method: areadatascript
     source:
     - name: ard/hb38/evt.script
+- name: ard/he00.ard #The Coliseum
+  multi:
+  - name: ard/jp/he00.ard
+  - name: ard/us/he00.ard
+  - name: ard/fr/he00.ard
+  - name: ard/gr/he00.ard
+  - name: ard/it/he00.ard
+  - name: ard/sp/he00.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/he00/evt.script
+- name: ard/he02.ard #Coliseum Gates (Destroyed)
+  multi:
+  - name: ard/jp/he02.ard
+  - name: ard/us/he02.ard
+  - name: ard/fr/he02.ard
+  - name: ard/gr/he02.ard
+  - name: ard/it/he02.ard
+  - name: ard/sp/he02.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/he02/evt.script
+- name: ard/he05.ard #Valley of the Dead
+  multi:
+  - name: ard/jp/he05.ard
+  - name: ard/us/he05.ard
+  - name: ard/fr/he05.ard
+  - name: ard/gr/he05.ard
+  - name: ard/it/he05.ard
+  - name: ard/sp/he05.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/he05/evt.script
+- name: ard/he06.ard #Hades' Chamber
+  multi:
+  - name: ard/jp/he06.ard
+  - name: ard/us/he06.ard
+  - name: ard/fr/he06.ard
+  - name: ard/gr/he06.ard
+  - name: ard/it/he06.ard
+  - name: ard/sp/he06.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/he06/evt.script
+- name: ard/he07.ard #Cave of the Dead: Entrance
+  multi:
+  - name: ard/jp/he07.ard
+  - name: ard/us/he07.ard
+  - name: ard/fr/he07.ard
+  - name: ard/gr/he07.ard
+  - name: ard/it/he07.ard
+  - name: ard/sp/he07.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/he07/evt.script
+- name: ard/he08.ard #Well of Captivity
+  multi:
+  - name: ard/jp/he08.ard
+  - name: ard/us/he08.ard
+  - name: ard/fr/he08.ard
+  - name: ard/gr/he08.ard
+  - name: ard/it/he08.ard
+  - name: ard/sp/he08.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/he08/evt.script
+- name: ard/he09.ard #Underdrome
+  multi:
+  - name: ard/jp/he09.ard
+  - name: ard/us/he09.ard
+  - name: ard/fr/he09.ard
+  - name: ard/gr/he09.ard
+  - name: ard/it/he09.ard
+  - name: ard/sp/he09.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/he09/evt.script
+- name: ard/he17.ard #Underworld Caverns: Atrium
+  multi:
+  - name: ard/jp/he17.ard
+  - name: ard/us/he17.ard
+  - name: ard/fr/he17.ard
+  - name: ard/gr/he17.ard
+  - name: ard/it/he17.ard
+  - name: ard/sp/he17.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/he17/evt.script
+- name: ard/he18.ard #Coliseum Gates (Hydra)
+  multi:
+  - name: ard/jp/he18.ard
+  - name: ard/us/he18.ard
+  - name: ard/fr/he18.ard
+  - name: ard/gr/he18.ard
+  - name: ard/it/he18.ard
+  - name: ard/sp/he18.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/he18/evt.script
+- name: ard/he19.ard #Underdrome (Hades)
+  multi:
+  - name: ard/jp/he19.ard
+  - name: ard/us/he19.ard
+  - name: ard/fr/he19.ard
+  - name: ard/gr/he19.ard
+  - name: ard/it/he19.ard
+  - name: ard/sp/he19.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/he19/evt.script
 - name: ard/lk02.ard #The King's Den
   multi:
   - name: ard/jp/lk02.ard
@@ -988,6 +1173,81 @@ assets:
     method: areadatascript
     source:
     - name: ard/lk15/evt.script
+- name: ard/lm01.ard #Ariel's Grotto
+  multi:
+  - name: ard/jp/lm01.ard
+  - name: ard/us/lm01.ard
+  - name: ard/fr/lm01.ard
+  - name: ard/gr/lm01.ard
+  - name: ard/it/lm01.ard
+  - name: ard/sp/lm01.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/lm01/evt.script
+- name: ard/lm02.ard #Undersea Courtyard (Day)
+  multi:
+  - name: ard/jp/lm02.ard
+  - name: ard/us/lm02.ard
+  - name: ard/fr/lm02.ard
+  - name: ard/gr/lm02.ard
+  - name: ard/it/lm02.ard
+  - name: ard/sp/lm02.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/lm02/evt.script
+- name: ard/lm03.ard #Undersea Courtyard (Dawn)
+  multi:
+  - name: ard/jp/lm03.ard
+  - name: ard/us/lm03.ard
+  - name: ard/fr/lm03.ard
+  - name: ard/gr/lm03.ard
+  - name: ard/it/lm03.ard
+  - name: ard/sp/lm03.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/lm03/evt.script
+- name: ard/lm04.ard #Performance Hall
+  multi:
+  - name: ard/jp/lm04.ard
+  - name: ard/us/lm04.ard
+  - name: ard/fr/lm04.ard
+  - name: ard/gr/lm04.ard
+  - name: ard/it/lm04.ard
+  - name: ard/sp/lm04.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/lm04/evt.script
+- name: ard/lm09.ard #Wrath of the Sea
+  multi:
+  - name: ard/jp/lm09.ard
+  - name: ard/us/lm09.ard
+  - name: ard/fr/lm09.ard
+  - name: ard/gr/lm09.ard
+  - name: ard/it/lm09.ard
+  - name: ard/sp/lm09.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/lm09/evt.script
 - name: ard/mu01.ard #Encampment
   multi:
   - name: ard/jp/mu01.ard
@@ -1198,6 +1458,81 @@ assets:
     method: areadatascript
     source:
     - name: ard/nm10/evt.script
+- name: ard/po01.ard #Starry Hill
+  multi:
+  - name: ard/jp/po01.ard
+  - name: ard/us/po01.ard
+  - name: ard/fr/po01.ard
+  - name: ard/gr/po01.ard
+  - name: ard/it/po01.ard
+  - name: ard/sp/po01.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/po01/evt.script
+- name: ard/po06.ard #A Windsday Tale
+  multi:
+  - name: ard/jp/po06.ard
+  - name: ard/us/po06.ard
+  - name: ard/fr/po06.ard
+  - name: ard/gr/po06.ard
+  - name: ard/it/po06.ard
+  - name: ard/sp/po06.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/po06/evt.script
+- name: ard/po07.ard #The Honey Hunt
+  multi:
+  - name: ard/jp/po07.ard
+  - name: ard/us/po07.ard
+  - name: ard/fr/po07.ard
+  - name: ard/gr/po07.ard
+  - name: ard/it/po07.ard
+  - name: ard/sp/po07.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/po07/evt.script
+- name: ard/po08.ard #Blossom Valley
+  multi:
+  - name: ard/jp/po08.ard
+  - name: ard/us/po08.ard
+  - name: ard/fr/po08.ard
+  - name: ard/gr/po08.ard
+  - name: ard/it/po08.ard
+  - name: ard/sp/po08.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/po08/evt.script
+- name: ard/po09.ard #Spooky Cave
+  multi:
+  - name: ard/jp/po09.ard
+  - name: ard/us/po09.ard
+  - name: ard/fr/po09.ard
+  - name: ard/gr/po09.ard
+  - name: ard/it/po09.ard
+  - name: ard/sp/po09.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/po09/evt.script
 - name: ard/tr01.ard #Canyon
   multi:
   - name: ard/jp/tr01.ard
@@ -1303,6 +1638,231 @@ assets:
     method: areadatascript
     source:
     - name: ard/tt01/evt.script
+- name: ard/tt03.ard #The Back Alleys
+  multi:
+  - name: ard/jp/tt03.ard
+  - name: ard/us/tt03.ard
+  - name: ard/fr/tt03.ard
+  - name: ard/gr/tt03.ard
+  - name: ard/it/tt03.ard
+  - name: ard/sp/tt03.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt03/evt.script
+- name: ard/tt04.ard #Sandlot
+  multi:
+  - name: ard/jp/tt04.ard
+  - name: ard/us/tt04.ard
+  - name: ard/fr/tt04.ard
+  - name: ard/gr/tt04.ard
+  - name: ard/it/tt04.ard
+  - name: ard/sp/tt04.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt04/evt.script
+- name: ard/tt05.ard #Sandlot (Day 4)
+  multi:
+  - name: ard/jp/tt05.ard
+  - name: ard/us/tt05.ard
+  - name: ard/fr/tt05.ard
+  - name: ard/gr/tt05.ard
+  - name: ard/it/tt05.ard
+  - name: ard/sp/tt05.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt05/evt.script
+- name: ard/tt08.ard #Station Plaza
+  multi:
+  - name: ard/jp/tt08.ard
+  - name: ard/us/tt08.ard
+  - name: ard/fr/tt08.ard
+  - name: ard/gr/tt08.ard
+  - name: ard/it/tt08.ard
+  - name: ard/sp/tt08.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt08/evt.script
+- name: ard/tt10.ard #Sunset Terrace
+  multi:
+  - name: ard/jp/tt10.ard
+  - name: ard/us/tt10.ard
+  - name: ard/fr/tt10.ard
+  - name: ard/gr/tt10.ard
+  - name: ard/it/tt10.ard
+  - name: ard/sp/tt10.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt10/evt.script
+- name: ard/tt19.ard #Basement Hall
+  multi:
+  - name: ard/jp/tt19.ard
+  - name: ard/us/tt19.ard
+  - name: ard/fr/tt19.ard
+  - name: ard/gr/tt19.ard
+  - name: ard/it/tt19.ard
+  - name: ard/sp/tt19.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt19/evt.script
+- name: ard/tt20.ard #Basement Hall (Axel)
+  multi:
+  - name: ard/jp/tt20.ard
+  - name: ard/us/tt20.ard
+  - name: ard/fr/tt20.ard
+  - name: ard/gr/tt20.ard
+  - name: ard/it/tt20.ard
+  - name: ard/sp/tt20.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt20/evt.script
+- name: ard/tt25.ard #The Mysterious Tower
+  multi:
+  - name: ard/jp/tt25.ard
+  - name: ard/us/tt25.ard
+  - name: ard/fr/tt25.ard
+  - name: ard/gr/tt25.ard
+  - name: ard/it/tt25.ard
+  - name: ard/sp/tt25.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt25/evt.script
+- name: ard/tt29.ard #Star Chamber
+  multi:
+  - name: ard/jp/tt29.ard
+  - name: ard/us/tt29.ard
+  - name: ard/fr/tt29.ard
+  - name: ard/gr/tt29.ard
+  - name: ard/it/tt29.ard
+  - name: ard/sp/tt29.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt29/evt.script
+- name: ard/tt30.ard #Moon Chamber
+  multi:
+  - name: ard/jp/tt30.ard
+  - name: ard/us/tt30.ard
+  - name: ard/fr/tt30.ard
+  - name: ard/gr/tt30.ard
+  - name: ard/it/tt30.ard
+  - name: ard/sp/tt30.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt30/evt.script
+- name: ard/tt32.ard #Station of Serenity
+  multi:
+  - name: ard/jp/tt32.ard
+  - name: ard/us/tt32.ard
+  - name: ard/fr/tt32.ard
+  - name: ard/gr/tt32.ard
+  - name: ard/it/tt32.ard
+  - name: ard/sp/tt32.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt32/evt.script
+- name: ard/tt34.ard #Station of Awakening
+  multi:
+  - name: ard/jp/tt34.ard
+  - name: ard/us/tt34.ard
+  - name: ard/fr/tt34.ard
+  - name: ard/gr/tt34.ard
+  - name: ard/it/tt34.ard
+  - name: ard/sp/tt34.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt34/evt.script
+- name: ard/tt36.ard #Tunnelway
+  multi:
+  - name: ard/jp/tt36.ard
+  - name: ard/us/tt36.ard
+  - name: ard/fr/tt36.ard
+  - name: ard/gr/tt36.ard
+  - name: ard/it/tt36.ard
+  - name: ard/sp/tt36.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt36/evt.script
+- name: ard/tt40.ard #Betwixt & Between
+  multi:
+  - name: ard/jp/tt40.ard
+  - name: ard/us/tt40.ard
+  - name: ard/fr/tt40.ard
+  - name: ard/gr/tt40.ard
+  - name: ard/it/tt40.ard
+  - name: ard/sp/tt40.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt40/evt.script
+- name: ard/tt41.ard #The Old Mansion (Mickey)
+  multi:
+  - name: ard/jp/tt41.ard
+  - name: ard/us/tt41.ard
+  - name: ard/fr/tt41.ard
+  - name: ard/gr/tt41.ard
+  - name: ard/it/tt41.ard
+  - name: ard/sp/tt41.ard
+  method: binarc
+  source:
+  - name: evt
+    type: areadatascript
+    method: areadatascript
+    source:
+    - name: ard/tt41/evt.script
 - name: ard/wi01.ard #Pier
   multi:
   - name: ard/jp/wi01.ard

@@ -2,6 +2,7 @@
 
 --Levels
 Party_Level  = 99 --1 to 99
+Summon_Level  = 7 --1 to 7
 Valor_Level  = 7 --1 to 7
 Wisdom_Level = 7 --1 to 7
 Limit_Level  = 7 --1 to 7
@@ -336,6 +337,7 @@ if true then --Levels
 	for Member = 0,12 do --Party level
 		WriteByte(Save+0x24FF + 0x114*Member, Party_Level)
 	end
+	WriteByte(Save+0x3526,Summon_Level)
 	WriteByte(Save+0x32F6,Valor_Level)
 	WriteByte(Save+0x332E,Wisdom_Level)
 	WriteByte(Save+0x3366,Limit_Level)
@@ -741,9 +743,22 @@ if Place == 0x1A04 then
 	elseif GoAWorld == 5 then
 		GoAMusic = 0x7F --A Day in Agrabah
 		MemtAddress = BAR(Sys3,0x08,0x428)
+	elseif GoAWorld == 6 then
+		if RNG == 1 then
+			GoAMusic = 0x67 --Olympus Coliseum
+		elseif RNG == 2 then
+			GoAMusic = 0x64 --The Underworld
+		end
+		MemtAddress = BAR(Sys3,0x08,0x38C)
 	elseif GoAWorld == 7 then
 		GoAMusic = 0xBA --Adventures in the Savannah
 		MemtAddress = BAR(Sys3,0x08,0x700)
+	elseif GoAWorld == 8 then
+		if RNG == 1 then
+			GoAMusic = 0x34 --The Afternoon Streets
+		elseif RNG == 2 then
+			GoAMusic = 0x85 --Magical Mystery
+		end
 	elseif GoAWorld == 9 then
 		GoAMusic = 0x98 --Reviving Hollow Bastion
 	elseif GoAWorld == 10 then
@@ -759,6 +774,20 @@ if Place == 0x1A04 then
 	elseif GoAWorld == 12 then
 		GoAMusic = 0x87 --Space Paranoids
 		MemtAddress = BAR(Sys3,0x08,0x698)
+	elseif GoAWorld == 13 then
+		if RNG == 1 then
+			GoAMusic = 0x76 --Lazy Afternoons
+		elseif RNG == 2 then
+			GoAMusic = 0x32 --Dive into the Heart
+		end
+		MemtAddress = BAR(Sys3,0x08,0x0B4)
+	elseif GoAWorld == 14 then
+		GoAMusic = 0x8D --Winnie the Pooh
+	elseif GoAWorld == 15 then
+		GoAMusic = 0x81 --Isn't it lovely?
+		MemtAddress = BAR(Sys3,0x08,0x734)
+	elseif GoAWorld == 22 then
+		GoAMusic = 0x78 --Beneath the Ground
 	elseif GoAWorld == 25 then
 		GoAMusic = 0x44 --Cavern of Remembrance
 	end
@@ -774,7 +803,7 @@ if Place == 0x1A04 then
 	end
 	if MemtAddress == BAR(Sys3,0x08,0x018) or MemtAddress == BAR(Sys3,0x08,0x6CC) then --No Guest
 		WriteInt(Party,0x12020100)
-	elseif MemtAddress == 0 then --Roxas
+	elseif MemtAddress == BAR(Sys3,0x08,0x734) or MemtAddress == BAR(Sys3,0x08,0x0B4) then --Roxas & Mermaid Sora
 		WriteInt(Party,0x12121200)
 	else --Yes Guest
 		WriteInt(Party,0x83020100)
@@ -791,19 +820,36 @@ if Place == 0x1A04 then
 		WriteByte(Save+0x3664,69) --Drive Recovery
 		WriteByte(Save+0x3665,69) --High Drive Recovery
 	end
+elseif Place == 0x2004 or Place == 0x2104 or Place == 0x2204 or Place == 0x2604 then --Revert costume on AS fights
+	local Costume = BAR(Sys3,0x08,0x150)
+	local MemtAddress = BAR(Sys3,0x08,0x018)
+	local MemtData = ReadArray(MemtAddress,18,OnPC)
+	WriteArray(Costume,MemtData,OnPC)
 end
 --MSN Editing
 if ReadInt(MSN+4,OnPC) > 1 then --MSN is loaded
 	BitNot(BAR(MSN,0x01,0x05),0x10,OnPC) --Disable Retry
-	local MSNType = ReadByte(BAR(MSN,0x01,0x08),OnPC)
-	--Change MSNType to Minigame
-	if MSNType == 0 then --Can access equipment menu
-	elseif MSNType == 5 or MSNType == 20 or MSNType == 25 then --No help prompt
-		WriteByte(BAR(MSN,0x01,0x08),25,OnPC)
-	else --Has help prompt
-		WriteByte(BAR(MSN,0x01,0x08),2,OnPC)
-	end
 	WriteByte(BAR(MSN,0x01,0x0D),0,OnPC) --Remove bonus level
+	local OldMSNType = ReadByte(BAR(MSN,0x01,0x08),OnPC)
+	local NewMSNType = 0
+	if OldMSNType == 0 then --Can access equipment menu
+	elseif OldMSNType == 8 or OldMSNType == 32 then --No continue option
+		NewMSNType = 32
+	elseif OldMSNType == 5 or OldMSNType == 20 or OldMSNType == 25 then --No help option
+		NewMSNType = 25
+	elseif OldMSNType == 30 then --Cups
+		NewMSNType = 30
+	else --Has all options
+		NewMSNType = 2
+	end
+	--Mission ending by room transitioning (crashes on quit/retry)
+	if Place == 0x0308 and Events(0x47,0x47,0x47) or --Mountain Trail Run
+		Place == 0x0506 and Events(0x6F,0x6F,0x6F) or --Hades Escape
+		Place == 0x1004 and Events(0x41,0x41,0x41) or --Ravine Trail Heartless IV
+		Place == 0x0411 and Events(0x38,0x38,0x38) then --I/O Tower Hallway Heartless
+			NewMSNType = 35
+	end
+	WriteByte(BAR(MSN,0x01,0x08),NewMSNType,OnPC)
 end
 end
 

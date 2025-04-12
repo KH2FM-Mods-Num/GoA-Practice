@@ -1,0 +1,190 @@
+Program 0xBF
+Bgm 120 120
+AreaSettings 7 10
+	SetJump Type 1 World HB Area 26 Entrance 28 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 3 World HE Area 0 Entrance 0 LocalSet 0 FadeType 16385
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HE Area 0 Entrance 1 LocalSet 191 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 28 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0xC0
+Bgm 120 120
+AreaSettings 7 10
+	SetJump Type 1 World HB Area 26 Entrance 26 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 3 World HE Area 0 Entrance 0 LocalSet 0 FadeType 16385
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HE Area 0 Entrance 1 LocalSet 192 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 26 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0xC1
+Bgm 120 120
+AreaSettings 7 10
+	SetJump Type 1 World HB Area 26 Entrance 24 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 3 World HE Area 0 Entrance 0 LocalSet 0 FadeType 16385
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HE Area 0 Entrance 1 LocalSet 193 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 24 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0x7C
+Bgm 120 120
+BattleLevel 38
+AreaSettings 8 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HE Area 0 Entrance 0 LocalSet 124 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0xC2
+Bgm 120 120
+AreaSettings 7 10
+	SetJump Type 1 World HB Area 26 Entrance 22 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 3 World HE Area 0 Entrance 0 LocalSet 0 FadeType 16385
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HE Area 0 Entrance 1 LocalSet 194 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 22 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0x7D
+Bgm 120 120
+BattleLevel 38
+AreaSettings 8 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HE Area 0 Entrance 0 LocalSet 125 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 25 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0xC3
+Bgm 120 120
+AreaSettings 7 10
+	SetJump Type 1 World HB Area 26 Entrance 21 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 3 World HE Area 0 Entrance 0 LocalSet 0 FadeType 16385
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HE Area 0 Entrance 1 LocalSet 195 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 21 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0xC4
+Bgm 120 120
+AreaSettings 7 50
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 3 World HE Area 0 Entrance 0 LocalSet 0 FadeType 16385
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HE Area 0 Entrance 1 LocalSet 196 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0xBD
+Bgm 120 120
+AreaSettings 7 10
+	SetJump Type 1 World HB Area 26 Entrance 32 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 3 World HE Area 0 Entrance 0 LocalSet 0 FadeType 16385
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HE Area 0 Entrance 1 LocalSet 189 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 32 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+
+Program 0xBE
+Bgm 120 120
+AreaSettings 7 10
+	SetJump Type 1 World HB Area 26 Entrance 30 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 3 World HE Area 0 Entrance 0 LocalSet 0 FadeType 16385
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World HE Area 0 Entrance 1 LocalSet 190 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 30 LocalSet 0 FadeType 1
+	SetPartyMenu 0

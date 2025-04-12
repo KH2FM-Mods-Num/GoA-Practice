@@ -1,0 +1,100 @@
+Program 0x55
+Bgm 119 119
+BattleLevel 2
+AreaSettings 8 -1
+	SetJump Type 1 World HB Area 26 Entrance 24 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 24 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World TT Area 0 Entrance 0 LocalSet 85 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 24 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "800_"
+
+
+Program 0x56
+Bgm 114 114
+BattleLevel 2
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 22 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World TT Area 0 Entrance 0 LocalSet 86 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 22 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "801_"
+
+
+Program 0x57
+Bgm 151 151
+BattleLevel 2
+AreaSettings 16 -1
+	SetJump Type 1 World HB Area 26 Entrance 21 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World TT Area 0 Entrance 0 LocalSet 87 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 21 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "801_"
+
+
+Program 0x58
+Bgm 119 119
+BattleLevel 2
+AreaSettings 8 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World TT Area 0 Entrance 0 LocalSet 88 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 23 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "800_"
+
+
+Program 0x54
+Bgm 119 119
+BattleLevel 2
+AreaSettings 8 -1
+	SetJump Type 1 World HB Area 26 Entrance 26 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 7 -1
+	SetJump Type 1 World HB Area 26 Entrance 26 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 139 -1
+	SetJump Type 2 World TT Area 0 Entrance 0 LocalSet 84 FadeType 1
+	SetPartyMenu 0
+
+AreaSettings 141 -1
+	SetJump Type 1 World HB Area 26 Entrance 26 LocalSet 0 FadeType 1
+	SetPartyMenu 0
+
+Spawn "800_"

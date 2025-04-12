@@ -195,6 +195,31 @@ L193:
  pushImm 10
  pushImm 42
  syscall 0, 76 ; trap_saveram_set_form_weapon (2 in, 0 out)
+ ;give magics at the start so you can customize them early
+ push 21 ;Fire
+ push 1
+ syscall 0, 63 ; trap_item_get (2 in, 1 out)
+ drop 
+ push 22 ;Blizzard
+ push 1
+ syscall 0, 63 ; trap_item_get (2 in, 1 out)
+ drop 
+ push 23 ;Thunder
+ push 1
+ syscall 0, 63 ; trap_item_get (2 in, 1 out)
+ drop 
+ push 24 ;Cure
+ push 1
+ syscall 0, 63 ; trap_item_get (2 in, 1 out)
+ drop 
+ push 87 ;Magnet
+ push 1
+ syscall 0, 63 ; trap_item_get (2 in, 1 out)
+ drop 
+ push 88 ;Reflect
+ push 1
+ syscall 0, 63 ; trap_item_get (2 in, 1 out)
+ drop 
  ret 
 D393:
 TXT393:
